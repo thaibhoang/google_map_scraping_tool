@@ -1,24 +1,15 @@
-# README
+Cach su dung tool:
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+Thêm google map key của bạn vào file .env với tên "GOOGLE_MAPS_API_KEY"
 
-Things you may want to cover:
+ruby version mình dùng là 3.4.1
+rails 8
 
-* Ruby version
+Chạy lệnh:
+$ bunle install
 
-* System dependencies
+Tìm kiếm các quận lớn của Hà Nội, Sài Gòn, Đà Nẵng
+$ rake "scan:full[TEXT BẠN MUỐN TÌM KIẾM]"
 
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+Tìm kiếm tự do
+$ rake "scan:dentists[TEXT BẠN MUỐN TÌM KIẾM]"
